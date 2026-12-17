@@ -1,0 +1,13 @@
+# Cline Rules File
+# This file defines coding and execution rules for the agent.
+# Add your custom rules below.
+#
+
+# Formatting Rules:
+# - All Python code must adhere to PEP 8 standards.
+# - Maximum line length must not exceed 120 characters.
+# - Use Black formatter for all code formatting.
+
+# Rules:
+# - [Rule 1]
+# - [Rule 2]
