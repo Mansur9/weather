@@ -1,13 +1,25 @@
-# Cline Rules File
-# This file defines coding and execution rules for the agent.
-# Add your custom rules below.
-#
+# Persistent instructions
 
-# Formatting Rules:
-# - All Python code must adhere to PEP 8 standards.
-# - Maximum line length must not exceed 120 characters.
-# - Use Black formatter for all code formatting.
+These rules apply to every change in this project.
 
-# Rules:
-# - [Rule 1]
-# - [Rule 2]
+## Stack
+
+- Language: Python 3.12
+- Framework: FastAPI
+- External HTTP: httpx.AsyncClient only
+- Config and validation: Pydantic and settings.py. External URLs come from environment variables or .env.
+- Dependencies: uv
+
+## Style
+
+- Follow PEP 8.
+- Maximum line length is 120 characters.
+- Format and lint with Ruff.
+
+## Mandatory checks
+
+After every code change, before the task is done:
+
+1. Run `ruff format`.
+2. Run `ruff check --fix`.
+3. Fix every remaining warning and error. Both commands must finish clean.
